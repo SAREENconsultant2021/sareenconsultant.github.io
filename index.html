@@ -1,0 +1,628 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sareen Consultant - Professional Tax & Financial Services</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <div class="nav-brand">
+                    <h2>Sareen Consultant</h2>
+                    <p class="tagline">Professional Tax & Financial Services</p>
+                </div>
+                <div class="nav-menu">
+                    <a href="#" class="nav-link active" data-page="home">Home</a>
+                    <a href="#" class="nav-link" data-page="calculators">Calculators</a>
+                    <a href="#" class="nav-link" data-page="pricing">Pricing</a>
+                    <a href="#" class="nav-link" data-page="rules">Rules & Codes</a>
+                    <a href="#" class="nav-link" data-page="expert-help">Expert Help</a>
+                </div>
+                <div class="nav-actions">
+                    <button class="btn btn--outline btn--sm" id="loginBtn">Login</button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Homepage -->
+    <div id="home-page" class="page active">
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <div class="hero-text">
+                        <h1>Professional Tax & Financial Services</h1>
+                        <p class="hero-subtitle">Expert assistance for ITR filing, GST compliance, and business planning. Get personalized help from certified professionals.</p>
+                        <div class="hero-actions">
+                            <button class="btn btn--primary btn--lg" id="getExpertHelpBtn">Get Expert Help</button>
+                            <button class="btn btn--outline btn--lg" id="viewPricingBtn">View Pricing</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Overview -->
+        <section class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Our Services</h2>
+                    <p class="section-subtitle">Comprehensive tax and financial solutions for individuals and businesses</p>
+                </div>
+                <div class="grid grid-3">
+                    <div class="card">
+                        <div class="card-header">
+                            <h3 class="card-title">ITR Filing</h3>
+                            <p class="card-description">Complete income tax return filing for all forms</p>
+                        </div>
+                        <div class="card-content">
+                            <ul>
+                                <li>ITR-1 & ITR-4: ₹300</li>
+                                <li>ITR-2 & ITR-3: ₹1,000</li>
+                                <li>Quick processing</li>
+                                <li>Expert guidance</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-header">
+                            <h3 class="card-title">GST Services</h3>
+                            <p class="card-description">Registration and return filing services</p>
+                        </div>
+                        <div class="card-content">
+                            <ul>
+                                <li>GST Registration: ₹2,000</li>
+                                <li>Return Filing: As per work</li>
+                                <li>Compliance support</li>
+                                <li>Expert assistance</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-header">
+                            <h3 class="card-title">Balance Sheet</h3>
+                            <p class="card-description">Professional balance sheet preparation</p>
+                        </div>
+                        <div class="card-content">
+                            <ul>
+                                <li>Self preparation: ₹800</li>
+                                <li>CA assisted: ₹1,800</li>
+                                <li>Accurate reporting</li>
+                                <li>Timely delivery</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section class="section" style="background: rgba(59, 130, 246, 0.05);">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Why Choose Us?</h2>
+                </div>
+                <div class="grid grid-4">
+                    <div class="text-center">
+                        <h3>📊 Expert Guidance</h3>
+                        <p>Professional assistance from certified tax experts</p>
+                    </div>
+                    <div class="text-center">
+                        <h3>⚡ Quick Processing</h3>
+                        <p>Fast and efficient service delivery</p>
+                    </div>
+                    <div class="text-center">
+                        <h3>💰 Transparent Pricing</h3>
+                        <p>Clear, upfront pricing with no hidden costs</p>
+                    </div>
+                    <div class="text-center">
+                        <h3>🛡️ Secure & Reliable</h3>
+                        <p>Your data is safe and confidential with us</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Calculators Page -->
+    <div id="calculators-page" class="page">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Financial Calculators</h2>
+                <p class="section-subtitle">Use our calculators to plan your finances</p>
+            </div>
+
+            <!-- Tax Calculator -->
+            <div class="calculator-card">
+                <div class="calculator-header">
+                    <h3 class="calculator-title">ITR Tax Calculator</h3>
+                    <p class="calculator-description">Compare old vs new tax regime</p>
+                </div>
+                <div class="calculator-form">
+                    <div class="form-group">
+                        <label class="form-label">Annual Income (₹)</label>
+                        <input type="number" class="form-input" id="taxIncome" placeholder="Enter annual income">
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Deductions (₹)</label>
+                        <input type="number" class="form-input" id="taxDeductions" placeholder="Enter total deductions">
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Tax Regime</label>
+                        <select class="form-select" id="taxRegime">
+                            <option value="old">Old Regime</option>
+                            <option value="new">New Regime</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <button class="btn btn--primary" id="calculateTaxBtn">Calculate Tax</button>
+                    </div>
+                </div>
+                <div class="calculator-results" id="taxResult">
+                    <p class="text-muted">Enter details to calculate tax</p>
+                </div>
+            </div>
+
+            <!-- GST Calculator -->
+            <div class="calculator-card">
+                <div class="calculator-header">
+                    <h3 class="calculator-title">GST Calculator</h3>
+                    <p class="calculator-description">Calculate GST inclusive/exclusive amounts</p>
+                </div>
+                <div class="calculator-form">
+                    <div class="form-group">
+                        <label class="form-label">Amount (₹)</label>
+                        <input type="number" class="form-input" id="gstAmount" placeholder="Enter amount">
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">GST Rate (%)</label>
+                        <select class="form-select" id="gstRate">
+                            <option value="5">5%</option>
+                            <option value="12">12%</option>
+                            <option value="18" selected>18%</option>
+                            <option value="28">28%</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">
+                            <input type="checkbox" id="gstInclusive"> GST Inclusive
+                        </label>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">
+                            <input type="checkbox" id="gstInterstate"> Interstate Supply
+                        </label>
+                    </div>
+                    <div class="form-group">
+                        <button class="btn btn--primary" id="calculateGSTBtn">Calculate GST</button>
+                    </div>
+                </div>
+                <div class="calculator-results" id="gstResult">
+                    <p class="text-muted">Enter details to calculate GST</p>
+                </div>
+            </div>
+
+            <!-- Loan Calculator -->
+            <div class="calculator-card">
+                <div class="calculator-header">
+                    <h3 class="calculator-title">Loan EMI Calculator</h3>
+                    <p class="calculator-description">Calculate monthly EMI for loans</p>
+                </div>
+                <div class="calculator-form">
+                    <div class="form-group">
+                        <label class="form-label">Loan Amount (₹)</label>
+                        <input type="number" class="form-input" id="loanPrincipal" placeholder="Enter loan amount">
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Interest Rate (% per annum)</label>
+                        <input type="number" class="form-input" id="loanRate" placeholder="Enter interest rate" step="0.1">
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Loan Tenure (years)</label>
+                        <input type="number" class="form-input" id="loanTenure" placeholder="Enter loan tenure">
+                    </div>
+                    <div class="form-group">
+                        <button class="btn btn--primary" id="calculateEMIBtn">Calculate EMI</button>
+                    </div>
+                </div>
+                <div class="calculator-results" id="emiResult">
+                    <p class="text-muted">Enter details to calculate EMI</p>
+                </div>
+            </div>
+
+            <!-- SIP Calculator -->
+            <div class="calculator-card">
+                <div class="calculator-header">
+                    <h3 class="calculator-title">SIP Calculator</h3>
+                    <p class="calculator-description">Calculate mutual fund SIP returns</p>
+                </div>
+                <div class="calculator-form">
+                    <div class="form-group">
+                        <label class="form-label">Monthly Investment (₹)</label>
+                        <input type="number" class="form-input" id="sipAmount" placeholder="Enter monthly SIP amount">
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Expected Return (% per annum)</label>
+                        <input type="number" class="form-input" id="sipReturn" placeholder="Enter expected return" step="0.1">
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Investment Period (years)</label>
+                        <input type="number" class="form-input" id="sipTenure" placeholder="Enter investment period">
+                    </div>
+                    <div class="form-group">
+                        <button class="btn btn--primary" id="calculateSIPBtn">Calculate SIP</button>
+                    </div>
+                </div>
+                <div class="calculator-results" id="sipResult">
+                    <p class="text-muted">Enter details to calculate SIP returns</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Pricing Page -->
+    <div id="pricing-page" class="page">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Service Pricing</h2>
+                <p class="section-subtitle">Transparent pricing for all our services</p>
+            </div>
+            <div class="grid grid-2">
+                <div class="pricing-card">
+                    <div class="card-header">
+                        <h3 class="card-title">ITR-1 Filing (Salary)</h3>
+                        <div class="pricing-amount">₹300</div>
+                        <p class="card-description">Basic salary ITR filing</p>
+                    </div>
+                    <div class="card-content">
+                        <ul>
+                            <li>Salaried individuals</li>
+                            <li>Quick processing</li>
+                            <li>2-3 working days</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="pricing-card">
+                    <div class="card-header">
+                        <h3 class="card-title">ITR-4 Filing (Business)</h3>
+                        <div class="pricing-amount">₹300</div>
+                        <p class="card-description">Presumptive business ITR filing</p>
+                    </div>
+                    <div class="card-content">
+                        <ul>
+                            <li>Presumptive business</li>
+                            <li>Quick processing</li>
+                            <li>2-3 working days</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="pricing-card">
+                    <div class="card-header">
+                        <h3 class="card-title">ITR-2 Filing (Capital Gains)</h3>
+                        <div class="pricing-amount">₹1,000</div>
+                        <p class="card-description">Capital gains ITR filing</p>
+                    </div>
+                    <div class="card-content">
+                        <ul>
+                            <li>Capital gains income</li>
+                            <li>Expert assistance</li>
+                            <li>5-7 working days</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="pricing-card">
+                    <div class="card-header">
+                        <h3 class="card-title">ITR-3 Filing (Business)</h3>
+                        <div class="pricing-amount">₹1,000</div>
+                        <p class="card-description">Business income ITR filing</p>
+                    </div>
+                    <div class="card-content">
+                        <ul>
+                            <li>Business income</li>
+                            <li>Expert assistance</li>
+                            <li>5-7 working days</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="pricing-card">
+                    <div class="card-header">
+                        <h3 class="card-title">GST Registration</h3>
+                        <div class="pricing-amount">₹2,000</div>
+                        <p class="card-description">New GST registration process</p>
+                    </div>
+                    <div class="card-content">
+                        <ul>
+                            <li>Complete registration</li>
+                            <li>Document assistance</li>
+                            <li>7-10 working days</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="pricing-card">
+                    <div class="card-header">
+                        <h3 class="card-title">GST Return Filing</h3>
+                        <div class="pricing-amount">As per work</div>
+                        <p class="card-description">Variable fees based on work complexity</p>
+                    </div>
+                    <div class="card-content">
+                        <ul>
+                            <li>Turnover-based pricing</li>
+                            <li>Contact for quote</li>
+                            <li>3-5 working days</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="pricing-card">
+                    <div class="card-header">
+                        <h3 class="card-title">Balance Sheet (Self)</h3>
+                        <div class="pricing-amount">₹800</div>
+                        <p class="card-description">DIY balance sheet preparation</p>
+                    </div>
+                    <div class="card-content">
+                        <ul>
+                            <li>Self preparation</li>
+                            <li>Template provided</li>
+                            <li>7-10 working days</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="pricing-card featured">
+                    <div class="card-header">
+                        <h3 class="card-title">Balance Sheet (CA Assisted)</h3>
+                        <div class="pricing-amount">₹1,800</div>
+                        <p class="card-description">Full CA assistance included</p>
+                    </div>
+                    <div class="card-content">
+                        <ul>
+                            <li>CA assistance included</li>
+                            <li>Expert review</li>
+                            <li>10-15 working days</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Rules & Codes Page -->
+    <div id="rules-page" class="page">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Rules & Codes</h2>
+                <p class="section-subtitle">Important rules and code references</p>
+            </div>
+
+            <!-- ITR Rules -->
+            <div class="rules-section">
+                <h3 class="rules-title">ITR Rules</h3>
+                <div class="rules-grid">
+                    <div class="rules-card">
+                        <h4 class="rules-card-title">Filing Guidelines</h4>
+                        <ul class="rules-list">
+                            <li>ITR-1 (Sahaj): For salaried individuals with income up to ₹50 lakh</li>
+                            <li>ITR-2: For individuals with capital gains, multiple house properties</li>
+                            <li>ITR-3: For individuals with business or professional income</li>
+                            <li>ITR-4 (Sugam): For presumptive business income up to ₹2 crore</li>
+                            <li>File ITR by July 31st for individuals (extended dates may apply)</li>
+                            <li>Choose correct business/profession code for ITR-3/ITR-4</li>
+                            <li>Maintain books of accounts for business income above ₹25 lakh</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- GST Rules -->
+            <div class="rules-section">
+                <h3 class="rules-title">GST Rules</h3>
+                <div class="rules-grid">
+                    <div class="rules-card">
+                        <h4 class="rules-card-title">Compliance Guidelines</h4>
+                        <ul class="rules-list">
+                            <li>GST registration mandatory for turnover above ₹20 lakh (₹10 lakh for NE states)</li>
+                            <li>File GSTR-1 by 11th of next month, GSTR-3B by 20th</li>
+                            <li>Use correct HSN/SAC codes (4-digit for turnover up to ₹5 cr, 6-digit above)</li>
+                            <li>CGST+SGST for intrastate supply, IGST for interstate supply</li>
+                            <li>Input tax credit available on business purchases with valid invoices</li>
+                            <li>Reverse charge applicable on specified services and goods</li>
+                            <li>E-invoicing mandatory for businesses with turnover above ₹5 crore</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ITR Business Codes -->
+            <div class="rules-section">
+                <h3 class="rules-title">ITR Business Codes</h3>
+                <table class="codes-table" id="itrBusinessCodesTable">
+                    <thead>
+                        <tr>
+                            <th>Code</th>
+                            <th>Description</th>
+                            <th>Category</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td><span class="code-value">09029</span></td><td>Commission Agents</td><td>Trading</td></tr>
+                        <tr><td><span class="code-value">16021</span></td><td>Social Media Influencers</td><td>Professional</td></tr>
+                        <tr><td><span class="code-value">21009</span></td><td>Speculative Trading (Intraday)</td><td>Trading</td></tr>
+                        <tr><td><span class="code-value">21010</span></td><td>Futures & Options Trading</td><td>Trading</td></tr>
+                        <tr><td><span class="code-value">21011</span></td><td>Delivery-based Equity Trading</td><td>Trading</td></tr>
+                        <tr><td><span class="code-value">09001</span></td><td>Wholesale Trade</td><td>Trading</td></tr>
+                        <tr><td><span class="code-value">16001</span></td><td>Software Development</td><td>Professional</td></tr>
+                        <tr><td><span class="code-value">16002</span></td><td>IT Consulting Services</td><td>Professional</td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- HSN SAC Codes -->
+            <div class="rules-section">
+                <h3 class="rules-title">HSN/SAC Codes</h3>
+                <table class="codes-table" id="hsnSacCodesTable">
+                    <thead>
+                        <tr>
+                            <th>Type</th>
+                            <th>Code</th>
+                            <th>Description</th>
+                            <th>GST Rate</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td><span class="code-value">HSN</span></td><td><span class="code-value">6201</span></td><td>Men's coats, jackets, suits</td><td>12%</td></tr>
+                        <tr><td><span class="code-value">HSN</span></td><td><span class="code-value">6202</span></td><td>Women's coats, jackets, suits</td><td>12%</td></tr>
+                        <tr><td><span class="code-value">HSN</span></td><td><span class="code-value">8517</span></td><td>Telephone sets, mobile phones</td><td>18%</td></tr>
+                        <tr><td><span class="code-value">HSN</span></td><td><span class="code-value">8471</span></td><td>Computers and accessories</td><td>18%</td></tr>
+                        <tr><td><span class="code-value">SAC</span></td><td><span class="code-value">995411</span></td><td>Accounting services</td><td>18%</td></tr>
+                        <tr><td><span class="code-value">SAC</span></td><td><span class="code-value">995421</span></td><td>Tax consulting services</td><td>18%</td></tr>
+                        <tr><td><span class="code-value">SAC</span></td><td><span class="code-value">995431</span></td><td>Business consulting services</td><td>18%</td></tr>
+                        <tr><td><span class="code-value">SAC</span></td><td><span class="code-value">998314</span></td><td>Legal services</td><td>18%</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <!-- Expert Help Page -->
+    <div id="expert-help-page" class="page">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Expert Help</h2>
+                <p class="section-subtitle">Get professional assistance for your tax and financial needs</p>
+            </div>
+            <div class="grid grid-2">
+                <div class="card">
+                    <div class="card-header">
+                        <h3 class="card-title">Contact Form</h3>
+                        <p class="card-description">Fill out the form and we'll contact you soon</p>
+                    </div>
+                    <form class="card-content" id="expertHelpForm">
+                        <div class="form-group">
+                            <label class="form-label">Name *</label>
+                            <input type="text" class="form-input" name="name" required placeholder="Enter your name">
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">Mobile Number *</label>
+                            <input type="tel" class="form-input" name="mobile" required placeholder="Enter mobile number">
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">Email ID *</label>
+                            <input type="email" class="form-input" name="email" required placeholder="Enter email address">
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">Service Required *</label>
+                            <select class="form-select" name="service" required>
+                                <option value="">Select service</option>
+                                <option value="ITR Filing">ITR Filing</option>
+                                <option value="GST Filing">GST Filing</option>
+                                <option value="GST Registration">GST Registration</option>
+                                <option value="Balance Sheet Preparation">Balance Sheet Preparation</option>
+                                <option value="Business Plan Help">Business Plan Help</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">Additional Details</label>
+                            <textarea class="form-textarea" name="details" placeholder="Any additional information or requirements"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn--primary btn--lg w-full">Submit Request</button>
+                    </form>
+                </div>
+                <div class="card">
+                    <div class="card-header">
+                        <h3 class="card-title">Contact Information</h3>
+                        <p class="card-description">Get in touch with us directly</p>
+                    </div>
+                    <div class="card-content">
+                        <div class="contact-item">
+                            <h4>📍 Address</h4>
+                            <p>#508 Industrial Area B<br>Millerganj, Ludhiana</p>
+                        </div>
+                        <div class="contact-item">
+                            <h4>📱 Mobile</h4>
+                            <p>+91-8283075973</p>
+                        </div>
+                        <div class="contact-item">
+                            <h4>☎️ Landline</h4>
+                            <p>0161-4669406</p>
+                        </div>
+                        <div class="contact-item">
+                            <h4>✉️ Email</h4>
+                            <p>sareenconsultant@gmail.com</p>
+                        </div>
+                        <div class="contact-item">
+                            <h4>🕒 Business Hours</h4>
+                            <p>Monday - Saturday: 9:00 AM - 6:00 PM<br>Sunday: Closed</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Login Modal -->
+    <div id="loginModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 class="modal-title">Login</h3>
+                <button class="modal-close">&times;</button>
+            </div>
+            <form id="loginForm">
+                <div class="form-group">
+                    <label class="form-label">Mobile Number *</label>
+                    <input type="tel" class="form-input" name="mobile" required placeholder="Enter mobile number">
+                </div>
+                <div class="form-group">
+                    <label class="form-label">Name *</label>
+                    <input type="text" class="form-input" name="name" required placeholder="Enter your name">
+                </div>
+                <button type="submit" class="btn btn--primary w-full">Login with OTP</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Sareen Consultant</h3>
+                    <p>Professional tax and financial services for individuals and businesses. Your trusted partner for all compliance needs.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Services</h3>
+                    <ul>
+                        <li><a href="#">ITR Filing</a></li>
+                        <li><a href="#">GST Services</a></li>
+                        <li><a href="#">Balance Sheet</a></li>
+                        <li><a href="#">Business Planning</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#">Pricing</a></li>
+                        <li><a href="#">Calculators</a></li>
+                        <li><a href="#">Rules & Codes</a></li>
+                        <li><a href="#">Expert Help</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <p>#508 Industrial Area B<br>Millerganj, Ludhiana</p>
+                    <p>Mobile: +91-8283075973</p>
+                    <p>Landline: 0161-4669406</p>
+                    <p>Email: sareenconsultant@gmail.com</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Sareen Consultant. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
